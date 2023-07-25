@@ -9,3 +9,8 @@ Use the labels and put the issue into the project that you want the issue to sho
 Supporting Comments:\
 Updates on the part, Pictures if possible with annotations or descriptions\
 Links or directories to cad file or item you are cadding around\
+Closing Comment:\
+Final Info/Pics\
+Notes for issues or manufacturing things\
+Did the part work or was it canceled for some reason?\
+Closing remarks/ ways it could be advanced?\
