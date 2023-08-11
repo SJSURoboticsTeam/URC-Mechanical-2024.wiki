@@ -7,6 +7,9 @@ Design initial notes should be saved for future reference to show future members
 * See if the old Rover has a corresponding Github Issue and note any flaws. 
 # Drawing
 Drawings are optional, and if the other divisions in the team gave you preferred placements ask if they can draw their ideas out or add their notes to your Github Issue. 
+# Calculations
+*Determine the math behind things like gear ratios or pulleys. If you do not know how to, please do not assume and ask for help. 
+(remind future me to put a link to resources here)
 # Other Things to Consider
 * Existing Parts
 * Hardware
