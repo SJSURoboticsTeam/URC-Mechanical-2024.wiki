@@ -9,8 +9,8 @@
 "_Name of Part Group_ - PS" for Part Studios
 "_Name of Rover Subsection_ - AS" for Assemblies
 ### Imports:
-&nbsp;&nbsp;&nbsp;&nbsp; Put the import into the Imports Folder and name it descriptively. 
-&nbsp;&nbsp;&nbsp;&nbsp; "Name of PCB, Rev Letter, Date Imported"
+&nbsp;&nbsp;&nbsp;&nbsp; Put the import into the Imports Folder and name it descriptively.\
+&nbsp;&nbsp;&nbsp;&nbsp; "Name of PCB, Rev Letter, Date Imported"\
 &nbsp;&nbsp;&nbsp;&nbsp; Use the description tab under properties of the part studio or assembly to describe the purpose if it has a similar name to another part. 
  ### Variables:
  Make the names descriptive or use the description tab if it is too long of a name.
